@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive IT Quiz 💻</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CANVAS FOR PARTICLES -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- START SCREEN -->
+    <div id="startScreen" class="screen">
+        <h1>IT Quiz 💻</h1>
+        <input type="text" id="username" placeholder="Skriv navnet ditt her...">
+        <button onclick="startQuiz()">Start Quiz 🚀</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quizScreen" class="screen hidden">
+        <div class="quiz-container">
+            <h2 id="question">Spørsmål</h2>
+            <div id="options"></div>
+            <p id="feedback"></p>
+            <p id="score">Poeng: 0</p>
+            <button class="backBtn" onclick="goBack()">⏮ Tilbake</button>
+        </div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="resultScreen" class="screen hidden">
+        <h2 id="finalText"></h2>
+        <div id="scoreBox">
+            <h3>Leaderboard:</h3>
+            <ul id="leaderboard"></ul>
+        </div>
+        <button onclick="restart()">Prøv igjen 🔄</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
